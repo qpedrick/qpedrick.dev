@@ -1,0 +1,66 @@
+# --- Node / package managers ---
+node_modules/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+.eslintcache
+
+# --- Next.js build outputs ---
+.next/
+.next/cache/
+.next-turbo/
+out/
+.vercel_build_output/
+
+# --- Contentlayer (generated) ---
+.contentlayer/
+.contentlayer-cache/
+
+# --- Vercel (CLI project link etc.) ---
+.vercel/
+
+# --- Environment files ---
+.env
+.env.*
+!.env.example    # keep the template tracked
+
+# --- Coverage / build artifacts ---
+coverage/
+.nyc_output/
+dist/
+build/
+logs/
+*.log
+*.log.*
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.orig
+
+# --- Optional: ignore heavy RAW/working photo files (keep your web JPG/WEBP/AVIF in /public) ---
+*.CR2
+*.CR3
+*.NEF
+*.ARW
+*.RAF
+*.ORF
+*.RW2
+*.DNG
+*.PSD
+*.AI
+*.INDD
+*.IDML
+*.sketch
+*.lrcat
+*.lrdata
+*.lrprev
+
+# --- Optional: generated public assets (if you add a build step that writes here) ---
+public/generated/

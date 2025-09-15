@@ -1,0 +1,29 @@
+---
+slug: heliponix-c2s
+title: Heliponix C2S Gateway
+date: 2025-05-01
+summary: C++23 gateway enabling MQTT batching and mDNS discovery on ZimaBlade.
+tech: [C++23, MQTT, Avahi/mDNS, Docker]
+featured: true
+---
+
+## Problem
+Cloud egress costs and device discovery pain across growing tower fleets.
+
+## Approach
+- Batched MQTT publishes
+- Avahi/mDNS for zero-config LAN discovery
+- Dockerized services, health checks
+
+## Architecture
+```
+[ MCU ] ⇄ [ Gateway (C++23) ] ⇄ [ Mosquitto ] ⇄ [ Cloud ]
+```
+
+## Results
+- Egress ↓ 72%
+- Provisioning time ↓ 65%
+
+## Next
+- TLS mutual auth
+- OTA updates

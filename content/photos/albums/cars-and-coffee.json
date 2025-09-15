@@ -1,0 +1,9 @@
+{
+  "title": "Cars & Coffee — Indy",
+  "slug": "cars-and-coffee-indy",
+  "description": "Selections from a recent meet.",
+  "photos": [
+    { "src": "/photos/cnc/maybach.jpeg", "alt": "Maybach detail", "width": 1600, "height": 1067 },
+    { "src": "/photos/cnc/mclaren-720.jpeg", "alt": "McLaren 720", "width": 1600, "height": 1067 }
+  ]
+}
